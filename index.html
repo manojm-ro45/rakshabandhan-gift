@@ -1,0 +1,3498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Raksha Bandhan 🌙❤️</title>
+
+<style>
+
+/* =====================================================
+   FONTS
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Great+Vibes&display=swap');
+
+
+/* =====================================================
+   BASIC
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+
+    font-family:
+        "Cormorant Garamond",
+        Georgia,
+        serif;
+
+    font-style: italic;
+
+    color: #f8f3ff;
+
+    background:
+        radial-gradient(
+            circle at 75% 12%,
+            rgba(255,245,190,0.07),
+            transparent 18%
+        ),
+        radial-gradient(
+            circle at 20% 70%,
+            rgba(92,70,180,0.10),
+            transparent 30%
+        ),
+        linear-gradient(
+            180deg,
+            #02030d 0%,
+            #050718 35%,
+            #080b24 70%,
+            #0b0d2c 100%
+        );
+}
+
+
+/* =====================================================
+   NIGHT SKY
+===================================================== */
+
+.night-sky {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+
+/* =====================================================
+   MOON
+===================================================== */
+
+.moon {
+    position: absolute;
+
+    top: 6%;
+    right: 8%;
+
+    width: 125px;
+    height: 125px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #ffffff 0%,
+            #fffde4 35%,
+            #fff2ad 70%,
+            #eadb91 100%
+        );
+
+    box-shadow:
+        0 0 20px rgba(255,250,205,.7),
+        0 0 55px rgba(255,240,160,.35),
+        0 0 110px rgba(255,235,150,.16);
+
+    animation: moonGlow 4s ease-in-out infinite;
+}
+
+@keyframes moonGlow {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.035);
+
+        box-shadow:
+            0 0 30px rgba(255,250,205,.85),
+            0 0 70px rgba(255,240,160,.45),
+            0 0 130px rgba(255,235,150,.2);
+    }
+}
+
+
+/* =====================================================
+   MOON MESSAGE
+===================================================== */
+
+.moon-message {
+    position: absolute;
+
+    top: 22%;
+    right: 6%;
+
+    font-family:
+        "Great Vibes",
+        cursive;
+
+    font-style: normal;
+
+    font-size: 25px;
+
+    color: #fff4bd;
+
+    text-shadow:
+        0 0 8px rgba(255,255,255,.8),
+        0 0 20px rgba(255,215,100,.7);
+
+    animation: moonHello 3s ease-in-out infinite;
+}
+
+@keyframes moonHello {
+
+    0%,
+    100% {
+        transform: translateY(0);
+        opacity: .65;
+    }
+
+    50% {
+        transform: translateY(-7px);
+        opacity: 1;
+    }
+}
+
+
+/* =====================================================
+   STARS
+===================================================== */
+
+.star {
+    position: absolute;
+
+    width: 2px;
+    height: 2px;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 5px #ffffff,
+        0 0 10px rgba(190,210,255,.7);
+
+    animation:
+        twinkle 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+
+    from {
+        opacity: .15;
+        transform: scale(.6);
+    }
+
+    to {
+        opacity: .95;
+        transform: scale(1.6);
+    }
+}
+
+
+/* =====================================================
+   SPECIAL STAR
+===================================================== */
+
+.big-star {
+    position: absolute;
+
+    color: #fff8c9;
+
+    font-size: 15px;
+
+    text-shadow:
+        0 0 8px white,
+        0 0 15px #ffe88b;
+
+    animation:
+        starPulse 3s infinite;
+}
+
+@keyframes starPulse {
+
+    0%,
+    100% {
+        opacity: .25;
+        transform: scale(.7);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
+
+
+/* =====================================================
+   FALLING STARS
+===================================================== */
+
+.falling-star {
+    position: absolute;
+
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    box-shadow:
+        0 0 7px white,
+        0 0 18px #bcd7ff;
+
+    animation:
+        fallingStar linear forwards;
+}
+
+.falling-star::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 100px;
+    height: 2px;
+
+    right: 2px;
+    top: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255,255,255,.75)
+        );
+
+    transform: rotate(-35deg);
+
+    transform-origin: right;
+}
+
+@keyframes fallingStar {
+
+    from {
+        transform: translate(0,0);
+        opacity: 1;
+    }
+
+    to {
+        transform:
+            translate(-300px,300px);
+
+        opacity: 0;
+    }
+}
+
+
+/* =====================================================
+   SPARKLES
+===================================================== */
+
+.sparkle {
+    position: absolute;
+
+    color: #ffeaa0;
+
+    font-size: 15px;
+
+    text-shadow:
+        0 0 7px white,
+        0 0 18px #ffd75e;
+
+    animation:
+        sparkleFloat 4s ease-in-out infinite;
+}
+
+@keyframes sparkleFloat {
+
+    0%,
+    100% {
+        transform:
+            translateY(0)
+            scale(.6);
+
+        opacity: .15;
+    }
+
+    50% {
+        transform:
+            translateY(-20px)
+            scale(1.25);
+
+        opacity: .9;
+    }
+}
+
+
+/* =====================================================
+   SOFT NIGHT CLOUDS
+===================================================== */
+
+.night-cloud {
+
+    position: absolute;
+
+    font-size: 55px;
+
+    opacity: .08;
+
+    filter: blur(1px);
+
+    animation:
+        cloudMove 30s linear infinite;
+}
+
+@keyframes cloudMove {
+
+    from {
+        transform:
+            translateX(-150px);
+    }
+
+    to {
+        transform:
+            translateX(110vw);
+    }
+}
+
+
+/* =====================================================
+   SCREENS
+===================================================== */
+
+.screen {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 20px;
+
+    z-index: 2;
+
+    animation:
+        screenIn .7s ease;
+}
+
+.screen.active {
+    display: flex;
+}
+
+@keyframes screenIn {
+
+    from {
+        opacity: 0;
+
+        transform:
+            scale(.97)
+            translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            scale(1)
+            translateY(0);
+    }
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.card {
+
+    width:
+        min(92%, 700px);
+
+    max-height:
+        92vh;
+
+    overflow-y:
+        auto;
+
+    padding:
+        32px;
+
+    border-radius:
+        30px;
+
+    background:
+        rgba(8,9,29,.62);
+
+    border:
+        1px solid
+        rgba(255,255,255,.13);
+
+    backdrop-filter:
+        blur(18px);
+
+    -webkit-backdrop-filter:
+        blur(18px);
+
+    box-shadow:
+
+        0 20px 70px
+        rgba(0,0,0,.55),
+
+        inset 0 1px 0
+        rgba(255,255,255,.08);
+
+    scrollbar-width:
+        thin;
+}
+
+
+/* =====================================================
+   TEXT
+===================================================== */
+
+h1 {
+
+    margin:
+        10px;
+
+    font-family:
+        "Great Vibes",
+        cursive;
+
+    font-style:
+        normal;
+
+    font-weight:
+        400;
+
+    font-size:
+        clamp(42px,8vw,70px);
+
+    line-height:
+        1.15;
+
+    color:
+        #fff4d0;
+
+    text-shadow:
+
+        0 0 8px
+        rgba(255,240,180,.5),
+
+        0 0 25px
+        rgba(255,190,100,.2);
+}
+
+
+h2 {
+
+    font-size:
+        clamp(28px,5vw,40px);
+
+    font-weight:
+        600;
+
+    color:
+        #f7eaff;
+}
+
+
+h3 {
+
+    font-size:
+        24px;
+
+    color:
+        #ffeeb5;
+}
+
+
+p {
+
+    font-size:
+        21px;
+
+    line-height:
+        1.55;
+
+    color:
+        #eee9fa;
+
+    font-weight:
+        500;
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+button {
+
+    border:
+        1px solid
+        rgba(255,255,255,.18);
+
+    padding:
+        14px 28px;
+
+    margin:
+        8px;
+
+    border-radius:
+        30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(178,71,125,.85),
+            rgba(104,70,166,.85)
+        );
+
+    color:
+        white;
+
+    font-family:
+        "Cormorant Garamond",
+        Georgia,
+        serif;
+
+    font-style:
+        italic;
+
+    font-size:
+        20px;
+
+    font-weight:
+        600;
+
+    cursor:
+        pointer;
+
+    transition:
+        .3s;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0,0,0,.3);
+}
+
+
+button:hover {
+
+    transform:
+        translateY(-3px)
+        scale(1.04);
+
+    box-shadow:
+        0 12px 30px
+        rgba(165,90,190,.35);
+}
+
+
+/* =====================================================
+   TEDDY
+===================================================== */
+
+.teddy {
+
+    font-size:
+        100px;
+
+    display:
+        inline-block;
+
+    filter:
+        drop-shadow(
+            0 0 15px
+            rgba(255,200,120,.25)
+        );
+}
+
+
+.bounce {
+
+    animation:
+        bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+
+    50% {
+        transform:
+            translateY(-18px);
+    }
+}
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+.floating-heart {
+
+    position:
+        fixed;
+
+    bottom:
+        -40px;
+
+    font-size:
+        25px;
+
+    pointer-events:
+        none;
+
+    animation:
+        floatHeart 5s linear forwards;
+
+    z-index:
+        50;
+}
+
+@keyframes floatHeart {
+
+    to {
+
+        transform:
+            translateY(-110vh)
+            rotate(360deg);
+
+        opacity:
+            0;
+    }
+}
+
+
+/* =====================================================
+   TEDDY ARMY
+===================================================== */
+
+.army {
+
+    font-size:
+        60px;
+
+    line-height:
+        1.5;
+
+    margin:
+        20px;
+
+    filter:
+        drop-shadow(
+            0 0 12px
+            rgba(255,200,120,.15)
+        );
+}
+
+
+/* =====================================================
+   HEART GAME
+===================================================== */
+
+.game-area {
+
+    height:
+        420px;
+
+    width:
+        100%;
+
+    position:
+        relative;
+
+    overflow:
+        hidden;
+
+    border:
+        2px dashed
+        rgba(255,130,175,.55);
+
+    border-radius:
+        25px;
+
+    background:
+        rgba(255,255,255,.035);
+
+    box-shadow:
+        inset 0 0 30px
+        rgba(255,100,170,.05);
+}
+
+
+.game-heart {
+
+    position:
+        absolute;
+
+    font-size:
+        38px;
+
+    cursor:
+        pointer;
+
+    user-select:
+        none;
+
+    animation:
+        heartPulse .8s infinite alternate;
+}
+
+@keyframes heartPulse {
+
+    from {
+        transform:
+            scale(.9);
+    }
+
+    to {
+        transform:
+            scale(1.15);
+    }
+}
+
+
+/* =====================================================
+   MEMORY GAME
+===================================================== */
+
+.memory-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(4,70px);
+
+    gap:
+        10px;
+
+    justify-content:
+        center;
+
+    margin:
+        20px auto;
+}
+
+
+.memory-card {
+
+    width:
+        70px;
+
+    height:
+        70px;
+
+    padding:
+        0;
+
+    border-radius:
+        15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #653b70,
+            #343067
+        );
+
+    border:
+        1px solid
+        rgba(255,255,255,.15);
+
+    font-size:
+        28px;
+}
+
+
+.memory-card.open {
+
+    background:
+        rgba(255,255,255,.92);
+
+    color:
+        #333;
+}
+
+
+/* =====================================================
+   SAVE THE TEDDY GAME
+===================================================== */
+
+.teddy-prison {
+
+    position:
+        relative;
+
+    margin:
+        20px auto;
+
+    padding:
+        25px;
+
+    width:
+        min(100%, 500px);
+
+    border-radius:
+        25px;
+
+    background:
+        rgba(255,255,255,.035);
+
+    border:
+        2px dashed
+        rgba(255,180,210,.35);
+
+    box-shadow:
+        inset 0 0 30px
+        rgba(255,100,170,.05);
+}
+
+
+.trapped-teddy {
+
+    font-size:
+        90px;
+
+    display:
+        inline-block;
+
+    animation:
+        teddyShake .7s ease-in-out infinite;
+}
+
+@keyframes teddyShake {
+
+    0%,
+    100% {
+        transform:
+            rotate(0deg);
+    }
+
+    25% {
+        transform:
+            rotate(-7deg)
+            translateX(-4px);
+    }
+
+    75% {
+        transform:
+            rotate(7deg)
+            translateX(4px);
+    }
+}
+
+
+.lock {
+
+    font-size:
+        42px;
+
+    display:
+        inline-block;
+
+    animation:
+        lockShake 1.5s ease-in-out infinite;
+}
+
+@keyframes lockShake {
+
+    0%,
+    70%,
+    100% {
+        transform:
+            rotate(0deg);
+    }
+
+    75% {
+        transform:
+            rotate(-10deg);
+    }
+
+    85% {
+        transform:
+            rotate(10deg);
+    }
+
+    95% {
+        transform:
+            rotate(-5deg);
+    }
+}
+
+
+.rescue-buttons {
+
+    display:
+        flex;
+
+    flex-wrap:
+        wrap;
+
+    justify-content:
+        center;
+}
+
+
+.rescue-button {
+
+    min-width:
+        150px;
+}
+
+
+.rescue-button.done {
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(58,160,100,.9),
+            rgba(43,117,90,.9)
+        );
+
+    pointer-events:
+        none;
+}
+
+
+.rescue-status {
+
+    min-height:
+        35px;
+
+    margin:
+        12px;
+
+    color:
+        #ffeeb5;
+
+    font-size:
+        21px;
+}
+
+
+.rescue-count {
+
+    font-size:
+        18px;
+
+    color:
+        #d8cfff;
+}
+
+
+/* =====================================================
+   PASSWORD GAME
+===================================================== */
+
+.password-box {
+
+    width:
+        min(100%, 500px);
+
+    margin:
+        25px auto;
+
+    padding:
+        30px;
+
+    border-radius:
+        25px;
+
+    background:
+        rgba(255,255,255,.035);
+
+    border:
+        1px solid
+        rgba(255,255,255,.14);
+
+    box-shadow:
+        inset 0 0 30px
+        rgba(130,100,255,.05);
+}
+
+
+.password-lock {
+
+    font-size:
+        75px;
+
+    display:
+        inline-block;
+
+    animation:
+        lockFloat 2s ease-in-out infinite;
+}
+
+@keyframes lockFloat {
+
+    0%,
+    100% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-8px);
+    }
+}
+
+
+.password-input {
+
+    width:
+        min(100%, 350px);
+
+    padding:
+        14px 20px;
+
+    border-radius:
+        30px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.2);
+
+    outline:
+        none;
+
+    background:
+        rgba(0,0,0,.35);
+
+    color:
+        white;
+
+    font-family:
+        "Cormorant Garamond",
+        Georgia,
+        serif;
+
+    font-style:
+        italic;
+
+    font-size:
+        20px;
+
+    text-align:
+        center;
+
+    margin:
+        12px auto;
+}
+
+
+.password-input:focus {
+
+    border-color:
+        rgba(255,220,150,.7);
+
+    box-shadow:
+        0 0 20px
+        rgba(255,210,130,.12);
+}
+
+
+.password-message {
+
+    min-height:
+        60px;
+
+    font-size:
+        20px;
+
+    margin-top:
+        15px;
+}
+
+
+.password-box.shake {
+
+    animation:
+        passwordShake .5s;
+}
+
+@keyframes passwordShake {
+
+    0% {
+        transform:
+            translateX(0);
+    }
+
+    20% {
+        transform:
+            translateX(-10px);
+    }
+
+    40% {
+        transform:
+            translateX(10px);
+    }
+
+    60% {
+        transform:
+            translateX(-8px);
+    }
+
+    80% {
+        transform:
+            translateX(8px);
+    }
+
+    100% {
+        transform:
+            translateX(0);
+    }
+}
+
+
+.password-box.unlocked {
+
+    box-shadow:
+        0 0 35px
+        rgba(255,220,120,.25),
+        inset 0 0 30px
+        rgba(255,220,120,.06);
+}
+
+
+/* =====================================================
+   WALKING SCENE
+===================================================== */
+
+.walk-scene {
+
+    position:
+        relative;
+
+    height:
+        430px;
+
+    width:
+        100%;
+
+    overflow:
+        hidden;
+
+    border-radius:
+        25px;
+
+    background:
+
+        linear-gradient(
+            to bottom,
+            #02030d 0%,
+            #080d2c 58%,
+            #101b31 58%,
+            #0a1424 100%
+        );
+
+    border:
+        1px solid
+        rgba(255,255,255,.12);
+}
+
+
+.walk-scene::before {
+
+    content:
+        "🌙";
+
+    position:
+        absolute;
+
+    top:
+        20px;
+
+    left:
+        35px;
+
+    font-size:
+        65px;
+
+    filter:
+        drop-shadow(
+            0 0 15px
+            #fff4a8
+        );
+}
+
+
+.walk-scene::after {
+
+    content:
+        "✦   ·   ✧   ·   ✦   ·   ✧";
+
+    position:
+        absolute;
+
+    top:
+        35px;
+
+    left:
+        25%;
+
+    font-size:
+        18px;
+
+    color:
+        white;
+
+    letter-spacing:
+        8px;
+
+    opacity:
+        .65;
+}
+
+
+.sun {
+    display:
+        none;
+}
+
+
+.cloud {
+
+    position:
+        absolute;
+
+    font-size:
+        55px;
+
+    opacity:
+        .08;
+}
+
+
+.brother {
+
+    position:
+        absolute;
+
+    bottom:
+        65px;
+
+    left:
+        -150px;
+
+    font-size:
+        100px;
+
+    z-index:
+        5;
+}
+
+
+.brother.walking {
+
+    animation:
+        walkToSister 4s forwards;
+}
+
+@keyframes walkToSister {
+
+    0% {
+        left:
+            -150px;
+    }
+
+    100% {
+        left:
+            42%;
+    }
+}
+
+
+.walk-gift {
+
+    position:
+        absolute;
+
+    bottom:
+        125px;
+
+    left:
+        47%;
+
+    font-size:
+        45px;
+
+    opacity:
+        0;
+
+    z-index:
+        6;
+}
+
+
+.walk-gift.show {
+
+    opacity:
+        1;
+
+    animation:
+        giftBounce 1s infinite;
+}
+
+@keyframes giftBounce {
+
+    50% {
+        transform:
+            translateY(-10px);
+    }
+}
+
+
+.sister {
+
+    position:
+        absolute;
+
+    bottom:
+        65px;
+
+    right:
+        40px;
+
+    font-size:
+        100px;
+}
+
+
+/* =====================================================
+   CONFETTI
+===================================================== */
+
+.confetti {
+
+    position:
+        fixed;
+
+    width:
+        12px;
+
+    height:
+        12px;
+
+    top:
+        -20px;
+
+    z-index:
+        100;
+
+    animation:
+        confettiFall 3s linear forwards;
+}
+
+@keyframes confettiFall {
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+    }
+}
+
+
+/* =====================================================
+   FINAL
+===================================================== */
+
+.final-teddy {
+
+    font-size:
+        100px;
+
+    animation:
+        heartbeat 1.2s infinite;
+
+    filter:
+        drop-shadow(
+            0 0 18px
+            rgba(255,150,180,.35)
+        );
+}
+
+@keyframes heartbeat {
+
+    50% {
+        transform:
+            scale(1.18);
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:600px) {
+
+    .card {
+        padding:
+            22px;
+    }
+
+
+    .teddy {
+        font-size:
+            75px;
+    }
+
+
+    .army {
+        font-size:
+            45px;
+    }
+
+
+    .moon {
+
+        width:
+            82px;
+
+        height:
+            82px;
+
+        right:
+            5%;
+    }
+
+
+    .moon-message {
+
+        top:
+            17%;
+
+        right:
+            4%;
+
+        font-size:
+            21px;
+    }
+
+
+    p {
+        font-size:
+            18px;
+    }
+
+
+    .walk-scene {
+        height:
+            360px;
+    }
+
+
+    .brother,
+    .sister {
+        font-size:
+            75px;
+    }
+
+
+    .memory-grid {
+
+        grid-template-columns:
+            repeat(4,55px);
+    }
+
+
+    .memory-card {
+
+        width:
+            55px;
+
+        height:
+            55px;
+
+        font-size:
+            22px;
+    }
+
+
+    .trapped-teddy {
+        font-size:
+            70px;
+    }
+
+
+    .rescue-button {
+        min-width:
+            130px;
+
+        padding:
+            12px 18px;
+
+        font-size:
+            18px;
+    }
+
+
+    .password-box {
+        padding:
+            20px;
+    }
+
+}
+
+
+/* =====================================================
+   EXTRA MOBILE HEIGHT FIX
+===================================================== */
+
+@media(max-width:600px) and (max-height:700px) {
+
+    .card {
+        max-height:
+            96vh;
+
+        padding:
+            16px;
+    }
+
+    h1 {
+        font-size:
+            42px;
+    }
+
+    h2 {
+        font-size:
+            27px;
+    }
+
+    p {
+        font-size:
+            17px;
+    }
+
+    .game-area {
+        height:
+            300px;
+    }
+
+    .teddy-prison {
+        margin:
+            10px auto;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     MAGICAL NIGHT SKY
+===================================================== -->
+
+<div class="night-sky">
+
+    <div class="moon"></div>
+
+    <div class="moon-message">
+        Hi Sista! 👋❤️
+    </div>
+
+
+    <div
+        class="night-cloud"
+        style="top:25%; left:-100px;">
+        ☁️
+    </div>
+
+
+    <div
+        class="night-cloud"
+        style="top:48%; left:20%; animation-delay:8s;">
+        ☁️
+    </div>
+
+
+    <div
+        class="night-cloud"
+        style="top:70%; left:60%; animation-delay:14s;">
+        ☁️
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     SCREEN 1
+===================================================== -->
+
+<section
+    class="screen active"
+    id="screen1">
+
+    <div class="card">
+
+        <div class="teddy bounce">
+            🧸
+        </div>
+
+        <h1>
+            Hello Sista! 👑❤️
+        </h1>
+
+        <p>
+            Your annoying brother has prepared
+            a top-secret Raksha Bandhan mission.
+        </p>
+
+        <p>
+            ⚠️ Warning: Excessive cuteness ahead.
+        </p>
+
+        <button onclick="goTo(2)">
+            START MISSION 🚀
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 2
+===================================================== -->
+
+<section
+    class="screen"
+    id="screen2">
+
+    <div class="card">
+
+        <h1>
+            🧸 Teddy Army 🧸
+        </h1>
+
+        <div class="army">
+
+            🧸 🧸 🧸 🧸
+
+            <br>
+
+            🧸 🧸 🧸 🧸
+
+            <br>
+
+            🧸 🧸 🧸 🧸
+
+        </div>
+
+        <h2>
+            They are guarding your surprise! 😂
+        </h2>
+
+        <p>
+            You need to defeat them by completing
+            five challenges.
+        </p>
+
+        <button onclick="goTo(3)">
+            CHALLENGE 1 ❤️
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 3
+     CHALLENGE 1
+===================================================== -->
+
+<section
+    class="screen"
+    id="screen3">
+
+    <div class="card">
+
+        <h2>
+            ❤️ Catch The Hearts ❤️
+        </h2>
+
+        <p>
+            Catch 5 hearts!
+        </p>
+
+        <h3>
+            Score:
+            <span id="score">0</span>
+            / 5
+        </h3>
+
+        <div
+            class="game-area"
+            id="gameArea">
+        </div>
+
+        <p id="heartMessage"></p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 4
+     CHALLENGE 2
+===================================================== -->
+
+<section
+    class="screen"
+    id="screen4">
+
+    <div class="card">
+
+        <h2>
+            😂 Challenge 2
+        </h2>
+
+        <h1>
+            Who Is The Most Annoying?
+        </h1>
+
+        <p>
+            Choose carefully...
+        </p>
+
+        <button onclick="wrongAnswer()">
+            👧 Sister
+        </button>
+
+        <button onclick="correctAnswer()">
+            🧸 Brother
+        </button>
+
+        <button onclick="wrongAnswer()">
+            🧸 Teddy
+        </button>
+
+        <h2 id="quizMessage"></h2>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 5
+     CHALLENGE 3
+===================================================== -->
+
+<section
+    class="screen"
+    id="screen5">
+
+    <div class="card">
+
+        <h2>
+            🧠 Challenge 3
+        </h2>
+
+        <p>
+            Match all the pairs!
+        </p>
+
+        <div
+            class="memory-grid"
+            id="memoryGrid">
+        </div>
+
+        <p id="memoryMessage"></p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 6
+     CHALLENGE 4
+     SAVE THE TEDDY
+===================================================== -->
+
+<section
+    class="screen"
+    id="screen6">
+
+    <div class="card">
+
+        <h2>
+            🧸 Challenge 4
+        </h2>
+
+        <h1>
+            Save The Teddy!
+        </h1>
+
+        <p>
+            Oh no! 😱 The teddy has been trapped!
+        </p>
+
+        <div class="teddy-prison">
+
+            <div class="lock">
+                🔒
+            </div>
+
+            <br>
+
+            <div class="trapped-teddy"
+                 id="trappedTeddy">
+                🧸
+            </div>
+
+            <div class="lock">
+                🔒
+            </div>
+
+        </div>
+
+        <p>
+            You need to do three things
+            to rescue him!
+        </p>
+
+        <div class="rescue-buttons">
+
+            <button
+                class="rescue-button"
+                id="chocolateButton"
+                onclick="rescueTeddy('chocolate')">
+
+                🍫 Give Chocolate
+
+            </button>
+
+
+            <button
+                class="rescue-button"
+                id="giftRescueButton"
+                onclick="rescueTeddy('gift')">
+
+                🎁 Give Gift
+
+            </button>
+
+
+            <button
+                class="rescue-button"
+                id="jokeButton"
+                onclick="rescueTeddy('joke')">
+
+                😂 Tell A Joke
+
+            </button>
+
+        </div>
+
+        <div
+            class="rescue-status"
+            id="rescueStatus">
+        </div>
+
+        <div
+            class="rescue-count"
+            id="rescueCount">
+
+            Rescues completed: 0 / 3
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 7
+     CHALLENGE 5
+     IMPOSSIBLE PASSWORD
+===================================================== -->
+
+<section
+    class="screen"
+    id="screen7">
+
+    <div class="card">
+
+        <h2>
+            🔐 Challenge 5
+        </h2>
+
+        <h1>
+            Teddy's Impossible Password
+        </h1>
+
+        <div class="password-box"
+             id="passwordBox">
+
+            <div class="password-lock">
+                🔒
+            </div>
+
+            <p>
+                The final surprise is locked!
+            </p>
+
+            <p>
+                🕵️ Here's your clue:
+            </p>
+
+            <h3>
+                "It's the nickname your brother gave you..."
+            </h3>
+
+            <p>
+                Hint: You are a ______
+            </p>
+
+            <input
+                type="text"
+                id="passwordInput"
+                class="password-input"
+                placeholder="Enter password..."
+                autocomplete="off"
+                onkeydown="handlePasswordKey(event)"
+            >
+
+            <br>
+
+            <button onclick="checkPassword()">
+                UNLOCK 🔓
+            </button>
+
+            <div
+                class="password-message"
+                id="passwordMessage">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 8
+     YOU WON
+===================================================== -->
+
+<section
+    class="screen"
+    id="screen8">
+
+    <div class="card">
+
+        <div class="teddy bounce">
+            🧸🏆
+        </div>
+
+        <h1>
+            YOU WON! 🎉
+        </h1>
+
+        <p>
+            The Teddy Army has been defeated!
+        </p>
+
+        <div class="army">
+            🧸 🧸 🧸
+        </div>
+
+        <p>
+            You completed all five challenges!
+        </p>
+
+        <p>
+            They have one final secret to reveal...
+        </p>
+
+        <button onclick="goTo(9)">
+            REVEAL THE SECRET 👀
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 9
+===================================================== -->
+
+<section
+    class="screen"
+    id="screen9">
+
+    <div class="card">
+
+        <h2>
+            🧸 Someone is coming...
+        </h2>
+
+        <div class="walk-scene">
+
+            <div
+                class="brother"
+                id="brother">
+                🧸
+            </div>
+
+            <div
+                class="walk-gift"
+                id="walkGift">
+                🎁
+            </div>
+
+            <div class="sister">
+                👧
+            </div>
+
+        </div>
+
+        <p id="walkText">
+            Your brother teddy is coming... 🚶‍♂️
+        </p>
+
+        <button
+            id="giftButton"
+            style="display:none;"
+            onclick="giveGift()">
+
+            🧸 Give Gift 🎁
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 10
+===================================================== -->
+
+<section
+    class="screen"
+    id="screen10">
+
+    <div class="card">
+
+        <div class="teddy">
+            🧸🎁
+        </div>
+
+        <h1>
+            This is for you, Sis ❤️
+        </h1>
+
+        <p>
+            Your brother teddy has brought you
+            something special.
+        </p>
+
+        <div style="font-size:100px;">
+            🎁
+        </div>
+
+        <button onclick="openGift()">
+            OPEN GIFT 🎁
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SCREEN 11
+===================================================== -->
+
+<section
+    class="screen"
+    id="screen11">
+
+    <div class="card">
+
+        <div class="final-teddy">
+            🧸❤️
+        </div>
+
+        <h1>
+            Happy Raksha Bandhan ❤️
+        </h1>
+
+        <p>
+            We fight.
+        </p>
+
+        <p>
+            We irritate each other.
+        </p>
+
+        <p>
+            We blame each other. 😂
+        </p>
+
+        <p>
+            But no matter what happens,
+            you're always my sister.
+        </p>
+
+        <p>
+            And I'll always have your back. 🫂❤️
+        </p>
+
+        <h2>
+            🤝 Brother's Promise
+        </h2>
+
+        <button onclick="finalJoke()">
+            ONE LAST THING 😂
+        </button>
+
+        <h2
+            id="finalJoke"
+            style="display:none;">
+
+            Now give me my Rakhi! 😂
+
+            <br><br>
+
+            And remember...
+
+            <br>
+
+            NO REFUND ON THIS BROTHER! 💀🤣
+
+        </h2>
+
+    </div>
+
+</section>
+
+
+<script>
+
+
+/* =====================================================
+   CREATE NIGHT SKY
+===================================================== */
+
+function createNightSky() {
+
+    const sky =
+        document.querySelector(
+            ".night-sky"
+        );
+
+
+    /* NORMAL STARS */
+
+    for (
+        let i = 0;
+        i < 120;
+        i++
+    ) {
+
+        let star =
+            document.createElement(
+                "div"
+            );
+
+        star.className =
+            "star";
+
+        star.style.left =
+            Math.random() * 100 +
+            "vw";
+
+        star.style.top =
+            Math.random() * 100 +
+            "vh";
+
+        star.style.animationDelay =
+            Math.random() * 4 +
+            "s";
+
+        star.style.animationDuration =
+            (
+                1.5 +
+                Math.random() * 3
+            ) +
+            "s";
+
+        sky.appendChild(
+            star
+        );
+
+    }
+
+
+    /* BIG SPARKLES */
+
+    for (
+        let i = 0;
+        i < 18;
+        i++
+    ) {
+
+        let sparkle =
+            document.createElement(
+                "div"
+            );
+
+        sparkle.className =
+            "big-star";
+
+        sparkle.innerText =
+            Math.random() > .5
+            ? "✦"
+            : "✧";
+
+        sparkle.style.left =
+            Math.random() * 100 +
+            "vw";
+
+        sparkle.style.top =
+            Math.random() * 100 +
+            "vh";
+
+        sparkle.style.animationDelay =
+            Math.random() * 4 +
+            "s";
+
+        sky.appendChild(
+            sparkle
+        );
+
+    }
+
+
+    /* SMALL SPARKLES */
+
+    for (
+        let i = 0;
+        i < 25;
+        i++
+    ) {
+
+        let sparkle =
+            document.createElement(
+                "div"
+            );
+
+        sparkle.className =
+            "sparkle";
+
+        sparkle.innerText =
+            "✦";
+
+        sparkle.style.left =
+            Math.random() * 100 +
+            "vw";
+
+        sparkle.style.top =
+            Math.random() * 100 +
+            "vh";
+
+        sparkle.style.animationDelay =
+            Math.random() * 5 +
+            "s";
+
+        sky.appendChild(
+            sparkle
+        );
+
+    }
+
+}
+
+
+/* =====================================================
+   FALLING STAR
+===================================================== */
+
+function createFallingStar() {
+
+    const sky =
+        document.querySelector(
+            ".night-sky"
+        );
+
+    let star =
+        document.createElement(
+            "div"
+        );
+
+    star.className =
+        "falling-star";
+
+    star.style.left =
+        (
+            30 +
+            Math.random() * 70
+        ) +
+        "vw";
+
+    star.style.top =
+        Math.random() * 45 +
+        "vh";
+
+    star.style.animationDuration =
+        (
+            1.2 +
+            Math.random() * 1.5
+        ) +
+        "s";
+
+    sky.appendChild(
+        star
+    );
+
+
+    setTimeout(
+        function() {
+            star.remove();
+        },
+        3000
+    );
+
+}
+
+
+createNightSky();
+
+
+setInterval(
+    createFallingStar,
+    1800
+);
+
+
+/* =====================================================
+   SCREEN NAVIGATION
+===================================================== */
+
+function goTo(number) {
+
+    document
+        .querySelectorAll(".screen")
+        .forEach(
+            function(screen) {
+
+                screen.classList
+                    .remove("active");
+
+            }
+        );
+
+
+    document
+        .getElementById(
+            "screen" + number
+        )
+        .classList
+        .add("active");
+
+
+    createHearts();
+
+
+    if (number === 3) {
+
+        startHeartGame();
+
+    }
+
+
+    if (number === 5) {
+
+        startMemoryGame();
+
+    }
+
+
+    if (number === 6) {
+
+        startSaveTeddy();
+
+    }
+
+
+    if (number === 7) {
+
+        startPasswordGame();
+
+    }
+
+
+    if (number === 9) {
+
+        startWalkingScene();
+
+    }
+
+}
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+function createHearts() {
+
+    for (
+        let i = 0;
+        i < 8;
+        i++
+    ) {
+
+        let heart =
+            document.createElement(
+                "div"
+            );
+
+        heart.className =
+            "floating-heart";
+
+        heart.innerText =
+            [
+                "❤️",
+                "💖",
+                "💕",
+                "💗"
+            ]
+            [
+                Math.floor(
+                    Math.random() * 4
+                )
+            ];
+
+        heart.style.left =
+            Math.random() * 100 +
+            "vw";
+
+        heart.style.animationDuration =
+            (
+                3 +
+                Math.random() * 3
+            ) +
+            "s";
+
+        document.body.appendChild(
+            heart
+        );
+
+
+        setTimeout(
+            function() {
+
+                heart.remove();
+
+            },
+            6000
+        );
+
+    }
+
+}
+
+
+/* =====================================================
+   HEART GAME
+===================================================== */
+
+let score = 0;
+
+let heartInterval;
+
+
+function startHeartGame() {
+
+    score = 0;
+
+    document
+        .getElementById("score")
+        .innerText =
+        "0";
+
+    document
+        .getElementById("heartMessage")
+        .innerText =
+        "";
+
+    clearInterval(
+        heartInterval
+    );
+
+
+    document
+        .getElementById("gameArea")
+        .innerHTML =
+        "";
+
+
+    heartInterval =
+        setInterval(
+            createGameHeart,
+            650
+        );
+
+}
+
+
+function createGameHeart() {
+
+    let area =
+        document.getElementById(
+            "gameArea"
+        );
+
+    let heart =
+        document.createElement(
+            "div"
+        );
+
+    heart.className =
+        "game-heart";
+
+    heart.innerText =
+        "❤️";
+
+    heart.style.left =
+        Math.random() * 88 +
+        "%";
+
+    heart.style.top =
+        Math.random() * 82 +
+        "%";
+
+
+    heart.onclick =
+        function() {
+
+            score++;
+
+
+            document
+                .getElementById(
+                    "score"
+                )
+                .innerText =
+                score;
+
+
+            heart.remove();
+
+
+            if (score >= 5) {
+
+                clearInterval(
+                    heartInterval
+                );
+
+
+                document
+                    .getElementById(
+                        "heartMessage"
+                    )
+                    .innerText =
+                    "🎉 Challenge completed!";
+
+
+                setTimeout(
+                    function() {
+
+                        goTo(4);
+
+                    },
+                    1000
+                );
+
+            }
+
+        };
+
+
+    area.appendChild(
+        heart
+    );
+
+
+    setTimeout(
+        function() {
+
+            if (heart.parentNode) {
+
+                heart.remove();
+
+            }
+
+        },
+        1500
+    );
+
+}
+
+
+/* =====================================================
+   QUIZ
+===================================================== */
+
+function wrongAnswer() {
+
+    document
+        .getElementById(
+            "quizMessage"
+        )
+        .innerText =
+        "❌ WRONG! Think again! 😂";
+
+}
+
+
+function correctAnswer() {
+
+    document
+        .getElementById(
+            "quizMessage"
+        )
+        .innerText =
+        "😂 CORRECT! Brother wins the Annoying Award!";
+
+
+    setTimeout(
+        function() {
+
+            goTo(5);
+
+        },
+        1500
+    );
+
+}
+
+
+/* =====================================================
+   MEMORY GAME
+===================================================== */
+
+let firstCard = null;
+
+let secondCard = null;
+
+let lockBoard = false;
+
+let matches = 0;
+
+
+function startMemoryGame() {
+
+    let grid =
+        document.getElementById(
+            "memoryGrid"
+        );
+
+    grid.innerHTML =
+        "";
+
+    firstCard =
+        null;
+
+    secondCard =
+        null;
+
+    lockBoard =
+        false;
+
+    matches =
+        0;
+
+
+    document
+        .getElementById(
+            "memoryMessage"
+        )
+        .innerText =
+        "";
+
+
+    let symbols = [
+
+        "🧸",
+        "🧸",
+
+        "❤️",
+        "❤️",
+
+        "🎁",
+        "🎁",
+
+        "🎀",
+        "🎀"
+
+    ];
+
+
+    symbols.sort(
+        function() {
+
+            return Math.random() - 0.5;
+
+        }
+    );
+
+
+    symbols.forEach(
+        function(symbol) {
+
+            let card =
+                document.createElement(
+                    "button"
+                );
+
+            card.className =
+                "memory-card";
+
+            card.innerText =
+                "❓";
+
+            card.dataset.symbol =
+                symbol;
+
+
+            card.onclick =
+                function() {
+
+                    flipCard(card);
+
+                };
+
+
+            grid.appendChild(
+                card
+            );
+
+        }
+    );
+
+}
+
+
+function flipCard(card) {
+
+    if (lockBoard)
+        return;
+
+
+    if (card === firstCard)
+        return;
+
+
+    card.innerText =
+        card.dataset.symbol;
+
+    card.classList.add(
+        "open"
+    );
+
+
+    if (!firstCard) {
+
+        firstCard =
+            card;
+
+        return;
+
+    }
+
+
+    secondCard =
+        card;
+
+
+    if (
+        firstCard.dataset.symbol ===
+        secondCard.dataset.symbol
+    ) {
+
+        matches++;
+
+
+        firstCard =
+            null;
+
+        secondCard =
+            null;
+
+
+        if (matches === 4) {
+
+            document
+                .getElementById(
+                    "memoryMessage"
+                )
+                .innerText =
+                "🎉 ALL PAIRS FOUND!";
+
+
+            setTimeout(
+                function() {
+
+                    goTo(6);
+
+                },
+                1200
+            );
+
+        }
+
+    }
+
+
+    else {
+
+        lockBoard =
+            true;
+
+
+        setTimeout(
+            function() {
+
+                firstCard.innerText =
+                    "❓";
+
+                secondCard.innerText =
+                    "❓";
+
+                firstCard.classList
+                    .remove("open");
+
+                secondCard.classList
+                    .remove("open");
+
+
+                firstCard =
+                    null;
+
+                secondCard =
+                    null;
+
+                lockBoard =
+                    false;
+
+            },
+            800
+        );
+
+    }
+
+}
+
+
+/* =====================================================
+   CHALLENGE 4
+   SAVE THE TEDDY
+===================================================== */
+
+let rescueCompleted = {
+
+    chocolate: false,
+
+    gift: false,
+
+    joke: false
+
+};
+
+
+let rescueTotal = 0;
+
+
+function startSaveTeddy() {
+
+    rescueCompleted = {
+
+        chocolate: false,
+
+        gift: false,
+
+        joke: false
+
+    };
+
+
+    rescueTotal =
+        0;
+
+
+    document
+        .getElementById(
+            "rescueCount"
+        )
+        .innerText =
+        "Rescues completed: 0 / 3";
+
+
+    document
+        .getElementById(
+            "rescueStatus"
+        )
+        .innerText =
+        "The poor teddy is waiting for your help! 🥺";
+
+
+    document
+        .getElementById(
+            "chocolateButton"
+        )
+        .classList
+        .remove("done");
+
+
+    document
+        .getElementById(
+            "giftRescueButton"
+        )
+        .classList
+        .remove("done");
+
+
+    document
+        .getElementById(
+            "jokeButton"
+        )
+        .classList
+        .remove("done");
+
+}
+
+
+function rescueTeddy(action) {
+
+    if (rescueCompleted[action]) {
+        return;
+    }
+
+
+    rescueCompleted[action] =
+        true;
+
+    rescueTotal++;
+
+
+    let message = "";
+
+    let button;
+
+
+    if (action === "chocolate") {
+
+        message =
+            "🧸 Teddy: YESSS! Chocolate! Best sister ever! 🍫😂";
+
+        button =
+            document.getElementById(
+                "chocolateButton"
+            );
+
+    }
+
+
+    if (action === "gift") {
+
+        message =
+            "🧸 Teddy: A gift?! Okay... you're forgiven! 😂🎁";
+
+        button =
+            document.getElementById(
+                "giftRescueButton"
+            );
+
+    }
+
+
+    if (action === "joke") {
+
+        message =
+            "🧸 Teddy: That joke was terrible... but I'll accept it! 💀😂";
+
+        button =
+            document.getElementById(
+                "jokeButton"
+            );
+
+    }
+
+
+    button.classList.add(
+        "done"
+    );
+
+
+    document
+        .getElementById(
+            "rescueStatus"
+        )
+        .innerText =
+        message;
+
+
+    document
+        .getElementById(
+            "rescueCount"
+        )
+        .innerText =
+        "Rescues completed: " +
+        rescueTotal +
+        " / 3";
+
+
+    if (rescueTotal === 3) {
+
+        let teddy =
+            document.getElementById(
+                "trappedTeddy"
+            );
+
+
+        teddy.innerText =
+            "🧸❤️";
+
+
+        teddy.style.animation =
+            "bounce 1s infinite";
+
+
+        document
+            .getElementById(
+                "rescueStatus"
+            )
+            .innerText =
+            "🔓 TEDDY SAVED! 🎉 He owes you one giant hug! 🧸❤️";
+
+
+        createConfetti();
+
+
+        setTimeout(
+            function() {
+
+                goTo(7);
+
+            },
+            1800
+        );
+
+    }
+
+}
+
+
+/* =====================================================
+   CHALLENGE 5
+   PASSWORD GAME
+===================================================== */
+
+function startPasswordGame() {
+
+    let input =
+        document.getElementById(
+            "passwordInput"
+        );
+
+
+    let message =
+        document.getElementById(
+            "passwordMessage"
+        );
+
+
+    let box =
+        document.getElementById(
+            "passwordBox"
+        );
+
+
+    input.value =
+        "";
+
+    message.innerText =
+        "";
+
+    box.classList.remove(
+        "shake"
+    );
+
+    box.classList.remove(
+        "unlocked"
+    );
+
+
+    setTimeout(
+        function() {
+
+            input.focus();
+
+        },
+        300
+    );
+
+}
+
+
+function handlePasswordKey(event) {
+
+    if (event.key === "Enter") {
+
+        checkPassword();
+
+    }
+
+}
+
+
+function checkPassword() {
+
+    let input =
+        document.getElementById(
+            "passwordInput"
+        );
+
+    let message =
+        document.getElementById(
+            "passwordMessage"
+        );
+
+    let box =
+        document.getElementById(
+            "passwordBox"
+        );
+
+
+    let password =
+        input.value.trim();
+
+
+    if (
+        password.toLowerCase() ===
+        "monkey"
+    ) {
+
+        message.innerHTML =
+            "🔓 PASSWORD ACCEPTED! 🎉<br><br>" +
+            "Yep! My little Monkey! ❤️";
+
+
+        box.classList.add(
+            "unlocked"
+        );
+
+
+        input.disabled =
+            true;
+
+
+        createConfetti();
+
+
+        setTimeout(
+            function() {
+
+                goTo(8);
+
+            },
+            2200
+        );
+
+    }
+
+
+    else {
+
+        message.innerHTML =
+            "❌ WRONG PASSWORD!<br>" +
+            "Come on... even you should know your own nickname! 😂";
+
+
+        box.classList.remove(
+            "shake"
+        );
+
+
+        void box.offsetWidth;
+
+
+        box.classList.add(
+            "shake"
+        );
+
+
+        input.select();
+
+    }
+
+}
+
+
+/* =====================================================
+   WALKING SCENE
+===================================================== */
+
+function startWalkingScene() {
+
+    let brother =
+        document.getElementById(
+            "brother"
+        );
+
+    let gift =
+        document.getElementById(
+            "walkGift"
+        );
+
+    let button =
+        document.getElementById(
+            "giftButton"
+        );
+
+    let text =
+        document.getElementById(
+            "walkText"
+        );
+
+
+    brother.classList
+        .remove("walking");
+
+    gift.classList
+        .remove("show");
+
+    button.style.display =
+        "none";
+
+
+    text.innerText =
+        "Your brother teddy is coming... 🚶‍♂️";
+
+
+    setTimeout(
+        function() {
+
+            brother.classList
+                .add("walking");
+
+        },
+        300
+    );
+
+
+    setTimeout(
+        function() {
+
+            gift.classList
+                .add("show");
+
+
+            text.innerText =
+                "He brought something for you... 🎁";
+
+
+            button.style.display =
+                "inline-block";
+
+        },
+        4300
+    );
+
+}
+
+
+/* =====================================================
+   GIVE GIFT
+===================================================== */
+
+function giveGift() {
+
+    let text =
+        document.getElementById(
+            "walkText"
+        );
+
+
+    text.innerText =
+        "🧸❤️ Brother Teddy: This is for you, Sis!";
+
+
+    createConfetti();
+
+
+    setTimeout(
+        function() {
+
+            goTo(10);
+
+        },
+        1800
+    );
+
+}
+
+
+/* =====================================================
+   OPEN GIFT
+===================================================== */
+
+function openGift() {
+
+    createConfetti();
+
+
+    setTimeout(
+        function() {
+
+            goTo(11);
+
+        },
+        800
+    );
+
+}
+
+
+/* =====================================================
+   CONFETTI
+===================================================== */
+
+function createConfetti() {
+
+    for (
+        let i = 0;
+        i < 100;
+        i++
+    ) {
+
+        let piece =
+            document.createElement(
+                "div"
+            );
+
+        piece.className =
+            "confetti";
+
+
+        piece.style.left =
+            Math.random() * 100 +
+            "vw";
+
+
+        piece.style.animationDuration =
+            (
+                2 +
+                Math.random() * 2
+            ) +
+            "s";
+
+
+        piece.style.background =
+            [
+                "#ff4f81",
+                "#ffd166",
+                "#6ecbff",
+                "#8be28b",
+                "#c58cff"
+            ]
+            [
+                Math.floor(
+                    Math.random() * 5
+                )
+            ];
+
+
+        piece.style.borderRadius =
+            Math.random() > .5
+            ? "50%"
+            : "0";
+
+
+        document.body.appendChild(
+            piece
+        );
+
+
+        setTimeout(
+            function() {
+
+                piece.remove();
+
+            },
+            4000
+        );
+
+    }
+
+}
+
+
+/* =====================================================
+   FINAL JOKE
+===================================================== */
+
+function finalJoke() {
+
+    document
+        .getElementById(
+            "finalJoke"
+        )
+        .style.display =
+        "block";
+
+
+    createConfetti();
+
+}
+
+</script>
+
+</body>
+
+</html>
